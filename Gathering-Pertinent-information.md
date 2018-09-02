@@ -15,3 +15,6 @@ In economics, cargo or freight are goods or produce being conveyed – generally
 ### Road
 
   It covers every corner of the country which the railway transport even could not cover. Road transport provides the basic infrastructural facilities to both the agricultural and industrial sector of the country.![](https://3.imimg.com/data3/CY/WS/MY-4044508/road-transport-service-500x500.jpg)
+
+### Air
+Air transport is the fastest mode of transport which has reduced distances and converted the world into one unit. But it is also the costliest mode of transport beyond the reach of many people. 
