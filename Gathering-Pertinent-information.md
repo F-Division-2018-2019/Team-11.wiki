@@ -8,6 +8,7 @@ In economics, cargo or freight are goods or produce being conveyed – generally
 2.Road
 3.Air
 4.Railway..etc
+ 
 
 
 
