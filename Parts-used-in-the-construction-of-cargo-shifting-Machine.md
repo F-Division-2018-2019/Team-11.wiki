@@ -4,6 +4,7 @@
 4. card board
 5. conveyor belt
 6. speed regulator
+7. metals
 
 ## Function
 * DC motor
