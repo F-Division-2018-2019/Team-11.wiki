@@ -31,3 +31,11 @@ The basic function that any switch is supposed to perform is to receive informat
 
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0DiQVKyfH5DtkjM3CeAwLWqomvkqIHZ5i73lAPIZy2ZIZKOXKkg)
 
+
+
+* Battery
+Its main function is to turn on or off the power of electricity flowing through wires. 
+
+
+
+![](https://rightbattery.com/wp-content/uploads/2013/07/standard-battery-types-alkaline-rechargeable.jpg)
