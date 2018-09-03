@@ -72,3 +72,42 @@ https://rightbattery.com/wp-content/uploads/2013/07/standard-battery-types-alkal
 
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
