@@ -59,12 +59,14 @@ This model consist of dc motor,battery,switches,cardboard and conveyor belt.This
 
 
 * DC motor
+
  A DC motor is a device which converts electrical energy into mechanical energy at a certain minimum voltage current.
 
 ![](https://rukminim1.flixcart.com/image/832/832/j8684280/learning-toy/w/5/x/12-volt-dc-motor-aptechdeals-original-imaey75jfj968mde.jpeg?q=70)
 
 
-* switch
+*  switch
+
 The basic function that any switch is supposed to perform is to receive information from any sources connected to it and dispatch the information to the appropriate destination only.
 
 ![](https://ae01.alicdn.com/kf/HTB1nkrDRVXXXXaoXpXXq6xXFXXXO/30A-3-7KW-Three-Phases-Motor-Power-Control-ON-OFF-Push-Button-Switch-AC-380V.jpg)
@@ -72,7 +74,7 @@ The basic function that any switch is supposed to perform is to receive informat
 
 
 
-* Battery
+*  Battery
 
 It's main function is to turn on or off the power of the electricity flowing through the wires.
 
