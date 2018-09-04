@@ -35,7 +35,7 @@ Cargo need to be transferred from one building to another building.The cargo tra
 
 
 
-Following was the information obtained through the basic research and customer interaction
+# Following was the information obtained through the basic research and customer interaction
 
 |Sl.no|Observation and from literary survey|Requirements|
 |--|--|--|
@@ -43,6 +43,26 @@ Following was the information obtained through the basic research and customer i
 |2|based on the cost of the machine|The price should not cross 45000|
 |3|Based on the other functions of machine|it should work simultaneously|
 |4|Based on the performance|It should work fast and should be safe|
+
+
+
+
+
+
+## Prioritize the identified design objectives
+
+Pair-wise comparison chart
+
+
+|Objectives|cost|safety|user friendly|weight|capability|result| 
+|----------|----|------|-------------|------|----------|------|
+|cost|0|1|0|0|1|2|
+|safety|1|0|1|1|1|4|
+|user friendly|1|0|0|1|1|3|
+|weight|0|0|0|0|0|0|
+|capability|1|0|1|1|0|3|
+
+
 
 
 
