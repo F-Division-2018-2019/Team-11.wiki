@@ -14,8 +14,8 @@ Cargo need to be transferred from one building to another building.The cargo tra
 
 
 1. Designer :    Lingraj, Hruthik,Mazher,Nithesh
-2. Clients     :
-3. Users       :
+2. Clients     :Vinay Talageri
+3. Users       :Workers
 
 |SI|Question such as|answers|This question helps the designer to establish|
 |--|----------------|-------|--------------------------------|
