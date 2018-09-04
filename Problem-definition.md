@@ -67,6 +67,15 @@ Pair-wise comparison chart
 
 
 
+# Problem definition version 1.1
+
+"Design a cargo machine which should be worked simultaneously it should be safe and used by the workers and should be effective and safe".
+
+
+
+
+
+
 
 
 
