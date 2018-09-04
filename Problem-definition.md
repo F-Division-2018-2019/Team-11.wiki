@@ -68,9 +68,23 @@ Pair-wise comparison chart
 
 
 # Problem definition version 1.1
-
-|"Design a cargo machine which should be worked simultaneously it should be safe and used by the workers and should be effective and safe".|
+|"Design a cargo machine which should be effective and safe it should be worked simultaneously and used by the workers"|
 |--|
+
+
+
+
+# Problem definition version 1.2
+|"design a cargo machine which should be effective and safe the cost of the machine should be 45000 the weight of the machine should not exceed 100 kg the length of the cargo machine should be 20 meters"
+|--|
+
+
+# Problem definition version 1.3
+|"Design a cargo machine which should be effective and safe it should be used by he workers the cost of machine should be 45000 the  weight should be 100 kg length should be 20 meters it should carry more cargo in less duration and it should be user friendly"|
+|--|
+
+
+
 
 
 
