@@ -1,8 +1,8 @@
 # Introduction
 Transportation is movement of people and goods from one location to another. 
 In earlier days to Transport cargo from one place to another place the peoples used animals as a Transporter and even themselves acted as a transporter by means they carried goods on there shoulder and head.
-In economics, cargo or freight are goods or produce being conveyed – generally for commercial gain – by water, air or land. Cargo was originally a shipload. Cargo now covers all types of freight, including that carried by train, van, truck ,intermodal container[1].
-
+In economics, cargo or freight are goods or produce being conveyed – generally for commercial gain – by water, air or land. Cargo was originally a shipload. Cargo now covers all types of freight, including that carried by train, van, truck 
+,intermodal container[1].
 
 
 
