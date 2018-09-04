@@ -1,7 +1,11 @@
 # Introduction
 Transportation is movement of people and goods from one location to another. 
 In earlier days to Transport cargo from one place to another place the peoples used animals as a Transporter and even themselves acted as a transporter by means they carried goods on there shoulder and head.
-In economics, cargo or freight are goods or produce being conveyed – generally for commercial gain – by water, air or land. Cargo was originally a shipload. Cargo now covers all types of freight, including that carried by train, van, truck.
+In economics, cargo or freight are goods or produce being conveyed – generally for commercial gain – by water, air or land. Cargo was originally a shipload. Cargo now covers all types of freight, including that carried by train, van, truck ,intermodal container[1].
+
+
+
+
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/Cargo_tricycle_in_Stockholm.jpg/440px-Cargo_tricycle_in_Stockholm.jpg)![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Mules_carrying_slate._Dharamsala.jpg/440px-Mules_carrying_slate._Dharamsala.jpg)
                      
                 
@@ -26,4 +30,27 @@ In economics, cargo or freight are goods or produce being conveyed – generally
 Air transport is the fastest mode of transport which has reduced distances and converted the world into one unit. But it is also the costliest mode of transport beyond the reach of many people. 
 
 ![](https://www.joc.com/sites/default/files/resize/field_feature_image/_assets_img_home_Peak_Air_OPs_LR-700x509.jpg)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## References
+[1] Wikisource Chisholm, Hugh, ed. (1911). "Cargo". Encyclopædia Britannica (11th ed.). Cambridge University Press.
+
+
+
+
+
 
