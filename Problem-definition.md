@@ -35,6 +35,19 @@ Cargo need to be transferred from one building to another building.The cargo tra
 
 
 
+Following was the information obtained through the basic research and customer interaction
+
+|Sl.no|Observation and from literary survey|Requirements|
+|--|--|--|
+|1|Based on the weight of cargo |should no exceed 100 kg|
+|2|based on the cost of the machine|It should not cross 45000|
+|3|Based on the other functions of machine|it should work simultaneously|
+|4|Based on the performance|It should be strengthen and safe|
+ 
+
+
+
+
 
 
 
