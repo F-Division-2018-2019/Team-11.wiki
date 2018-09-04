@@ -37,8 +37,15 @@ Air transport is the fastest mode of transport which has reduced distances and c
 
 
 ## Related images
+This model consist of dc motor,battery,switches,cardboard and conveyor belt.This is used to carry cargo from one building to another building.
+
+
+
+
+
 
 ![](https://i.ytimg.com/vi/EOPCZhKGPLA/maxresdefault.jpg)
+
 
 
 
