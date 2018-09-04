@@ -17,13 +17,13 @@ Cargo need to be transferred from one building to another building.The cargo tra
 2. Clients     :
 3. Users       :
 
-|SI|Question such as|answers|This question helps the designer|
+|SI|Question such as|answers|This question helps the designer to establish|
 |--|----------------|-------|--------------------------------|
 |1 |What should be the height of the building?|80metres|objective|
 |2 |Can the machine work simultaneously?|yes| objective|
 |3|who will be using the machine?|workers|objective|
 |4|what is the budget of the total work?|80000|constraints|
-|5|what should be the size of the machine?|should be wide and long|ontraints|
+|5|what should be the size of the machine?|should be wide and long|constraints|
 |6|how long does the machine should be used?|simultaneously|constraints|
 |7|what should be the cost of the machine?|45000|constraints|
 |8|what should be the weight of the machine?|around 100kg|constraints|
