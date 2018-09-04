@@ -28,7 +28,7 @@ Cargo need to be transferred from one building to another building.The cargo tra
 |7|what should be the cost of the machine?|45000/-|constraints|
 |8|what should be the weight of the machine?| should not exceed 100kg|constraints|
 |9|what should be the length of the machine?|20 meters|constraints|
-|10|what other functions you expect to be included?|sense and work automatically|functions|
+|10|what other functions you expect to be included?| it should sense the object and work automatically|functions|
 |11|what must be the basic function of the machine?|carrying the cargo up and down|functions|
 |12|How fast the machine should work?|by incresing the strength of machine|functions|
 
