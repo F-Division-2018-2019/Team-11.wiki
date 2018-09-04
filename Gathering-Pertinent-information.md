@@ -55,7 +55,13 @@ This model consist of dc motor,battery,switches,cardboard and conveyor belt.This
 3. Battery
 4. conveyor belt
 5. card board
-6. speed controler
+6. speed controller
+
+
+* DC motor
+ A DC motor is a device which converts electrical energy into mechanical energy at a certain minimum voltage current.
+
+
 
 
 
