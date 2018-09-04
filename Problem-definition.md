@@ -1,5 +1,5 @@
 # cargo machine
-Cargo need to be transferred from one building to another building.The cargo transfer machine should be user friendly and it should be able to work simultaneously.The height of the cargo machine should not exceed 4 meters .The width of the machine should be 1 meter.The interior design should be fully metal based and it should not cross the budget of 45000.
+Cargo need to be transferred from one building to another building.The cargo transfer machine should be user friendly and it should be able to work simultaneously.The height of the cargo machine should not exceed 4 meters .The width of the machine should be 1 meter.The interior design should be fully metal based and it should not cross the budget of 1500.
 
 
 
@@ -19,15 +19,15 @@ Cargo need to be transferred from one building to another building.The cargo tra
 
 |SI|Question such as|answers|This question helps the designer to establish|
 |--|----------------|-------|--------------------------------|
-|1 |What should be the height of the building?|80 metres|constraints|
+|1 |What should be the height of the building?|should not exceed 1 meters|constraints|
 |2 |Can the machine work simultaneously?|yes| objective|
 |3|who will be using the machine?|workers|objective|
-|4|what is the budget of the total work?|80000/-|constraints|
+|4|what is the budget of the total work?|1500/-|constraints|
 |5|what should be the strength of the machine?|should be effective and safe|objective|
 |6|how long does the machine should be used?|simultaneously|objective|
-|7|what should be the cost of the machine?|45000/-|constraints|
-|8|what should be the weight of the machine?| should not exceed 100kg|constraints|
-|9|what should be the length of the machine?|20 meters|constraints|
+|7|what should be the cost of the machine?|2000/-|constraints|
+|8|what should be the weight of the machine?| should not exceed 5kg|constraints|
+|9|what should be the length of the machine?|within 1 meters|constraints|
 |10|what other functions you expect to be included?|It should carry more cargo in less duration |functions|
 |11|what must be the basic function of the machine?|carrying the cargo up and down|functions|
 |12|How fast the machine should work?|by incresing the strength of machine|functions|
@@ -39,8 +39,8 @@ Cargo need to be transferred from one building to another building.The cargo tra
 
 |Sl.no|Observation and from literary survey|Requirements|
 |--|--|--|
-|1|Based on the weight of cargo |should no exceed 100 kg|
-|2|based on the cost of the machine|The price should not cross 45000|
+|1|Based on the weight of cargo |should not exceed 5kg|
+|2|based on the cost of the machine|The price should not cross 2000|
 |3|Based on the other functions of machine|it should work simultaneously|
 |4|Based on the performance|It should work fast and should be safe|
 
@@ -75,12 +75,12 @@ Pair-wise comparison chart
 
 
 # Problem definition version 1.2
-|"design a cargo machine which should be effective and safe the cost of the machine should be 45000 the weight of the machine should not exceed 100 kg the length of the cargo machine should be 20 meters"
+|"design a cargo machine which should be effective and safe the cost of the machine should be  the weight of the machine should not exceed 5 kg the length of the cargo machine should be within 1 meters"
 |--|
 
 
 # Problem definition version 1.3
-|"Design a cargo machine which should be effective and safe it should be used by he workers the cost of machine should be 45000 the  weight should be 100 kg length should be 20 meters it should carry more cargo in less duration and it should be user friendly"|
+|"Design a cargo machine which should be effective and safe it should be used by he workers the cost of machine should be 2000 the  weight should be 5 kg length should be 1 meters it should carry more cargo in less duration and it should be user friendly"|
 |--|
 
 
