@@ -24,7 +24,7 @@ Cargo need to be transferred from one building to another building.The cargo tra
 |3|who will be using the machine?|workers|objective|
 |4|what is the budget of the total work?|80000/-|constraints|
 |5|what should be the strength of the machine?|should be effective and safe|objective|
-|6|how long does the machine should be used?|simultaneously|constraints|
+|6|how long does the machine should be used?|simultaneously|objective|
 |7|what should be the cost of the machine?|45000/-|constraints|
 |8|what should be the weight of the machine?|around 100kg|constraints|
 |9|what should be the length of the machine?|20 meters|constraints|
