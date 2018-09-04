@@ -48,6 +48,16 @@ This model consist of dc motor,battery,switches,cardboard and conveyor belt.This
 
 
 
+
+![](https://www.bing.com/th?id=OIP.5rgs-POZSXVqJOvNcH64QAHaHa&w=225&h=216&c=7&o=5&dpr=1.5&pid=1.7)
+
+
+
+
+
+
+
+
 # Parts used in the construction of cargo shifting machine
 
 1. Dc motor
