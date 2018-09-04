@@ -1,13 +1,4 @@
-1. DC motor
-2. switch
-3. battery
-4. card board
-5. conveyor belt
-6. speed regulator
-7. metals
-
-## Function
-* DC motor
+a
 
 A DC motor is which converts direct current electrical energy into mechanical energy.
 
