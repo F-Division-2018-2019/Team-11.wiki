@@ -32,6 +32,16 @@ Air transport is the fastest mode of transport which has reduced distances and c
 ![](https://www.joc.com/sites/default/files/resize/field_feature_image/_assets_img_home_Peak_Air_OPs_LR-700x509.jpg)
 
 
+# Cargo shifting machine
+
+
+
+Related images
+
+
+ 
+
+
 
 
 
