@@ -42,8 +42,13 @@ Following was the information obtained through the basic research and customer i
 |1|Based on the weight of cargo |should no exceed 100 kg|
 |2|based on the cost of the machine|The price should not cross 45000|
 |3|Based on the other functions of machine|it should work simultaneously|
-|4|Based on the performance|It should be strengthen and safe|
- 
+|4|Based on the performance|It should work fast and should be safe|
+
+
+
+
+
+
 
 
 
