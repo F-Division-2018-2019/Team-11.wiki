@@ -47,7 +47,7 @@ Air transport is the fastest mode of transport which has reduced distances and c
 
 
 ## References
-[1] Wikisource Chisholm, Hugh, ed. (1911). "Cargo". Encyclopædia Britannica (11th ed.). Cambridge University Press.
+
 
 
 
