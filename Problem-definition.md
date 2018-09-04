@@ -17,20 +17,20 @@ Cargo need to be transferred from one building to another building.The cargo tra
 2. Clients     :
 3. Users       :
 
-|SI|Question such as|This question helps the designer|
-|--|----------------|--------------------------------|
-|1 |What should be the height of the building?|objective|
-|2 |Can the machine work simultaneously?| objective|
-|3|who will be using the device?|objective|
-|4|what is the budget?|constraints|
-|5|what should be the size of the machine?|constraints|
-|6|how long does the machine should be used?|constraints|
+|SI|Question such as|answers|This question helps the designer|
+|--|----------------|-------|--------------------------------|
+|1 |What should be the height of the building?|80metres|objective|
+|2 |Can the machine work simultaneously?|yes| objective|
+|3|who will be using the machine?|workers|objective|
+|4|what is the budget of the total work?|80000|constraints|
+|5|what should be the size of the machine?|should be wide and long|ontraints|
+|6|how long does the machine should be used?|simultaneously|constraints|
 |7|what should be the cost of the machine?|constraints|
-|8|what should be the weight of the machine?|constraints|
-|9|what should be the height of the machine?|constraints|
-|10|what other functions you expect to be included?|functions|
-|11|what must be the basic function of the machine?|functions|
-|12|How fast the machine should work?|functions|
+|8|what should be the weight of the machine?|45000|constraints|
+|9|what should be the length of the machine?|20|constraints|
+|10|what other functions you expect to be included?|sense and work automatically|functions|
+|11|what must be the basic function of the machine?|carrying the cargo up and down|functions|
+|12|How fast the machine should work?|by incresing the strength of machine|functions|
 
 
 
