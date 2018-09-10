@@ -8,3 +8,7 @@
 |1.Switch on the machine|2.Machine is generated|
 |3.Object keept on the machine|4.Starts to move|
 |5.Takes the cargo|6.Carries the object and transfer cargo up and down|
+
+## Conceptual design
+|Function|Mean 1|Mean 2|Mean 3|
+|--|---|--|--|
