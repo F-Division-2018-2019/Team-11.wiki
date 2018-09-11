@@ -19,6 +19,9 @@
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|
-
+|On the Machine|By electricity|solar|Battery|Generator|
+|Display the screen | |Light|By voice|sensor|
+|Select the input|Touch screen|key pad|voice|
+|Alert notification|sound|LED light|screen|
 
 
