@@ -11,5 +11,4 @@
 |Function|Mean 1|Mean 2|Mean 3|
 |--|---|--|--|
 |Switch on the machine|By hand|By touch the screen|By voice|
-|Machine generated|By electricity|By generator|By solar energy|
 |Ready to move the machine|By electricity|By motor|By conveyor belt|
