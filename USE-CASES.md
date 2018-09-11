@@ -15,5 +15,7 @@
 |  |7.Display the notification |
 |8.Off the machine| |
 
+## Morphological Chart
+
 
 
