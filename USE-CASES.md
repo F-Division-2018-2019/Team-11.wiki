@@ -6,15 +6,14 @@
 
 # Functional structure
 ## User case 
-|User|Machine|
+|user|Machine|
 |---|--|
-
-
-## Conceptual design
-|Function|Mean 1|Mean 2|Mean 3|
-|--|---|--|--|
-|Switch on the machine|By hand|By touch the screen|By voice|
-|Ready to move the machine|By electricity|By motor|By conveyor belt|
+|1.On the machine|2.Display the screen|
+|3.Select the input|4.Accepts the input|
+|  |5.Display the input/Menu|
+| |6.Transfer the cargo through crank slider|
+|  |7.Display the notification |
+|8.Off the machine| |
 
 
 
