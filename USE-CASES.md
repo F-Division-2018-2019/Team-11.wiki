@@ -12,3 +12,6 @@
 |--|---|--|--|
 |Switch on the machine|By hand|By touch the screen|By voice|
 |Ready to move the machine|By electricity|By motor|By conveyor belt|
+
+
+
