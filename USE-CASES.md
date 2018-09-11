@@ -3,7 +3,7 @@
 
 
 # Functional structure
-## User case 1
+## User case 
 |User|Machine|
 |---|--|
 
