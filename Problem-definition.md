@@ -1,5 +1,5 @@
 # cargo machine
-Cargo need to be transferred from one building to another building.The cargo transfer machine should be user friendly and it should be able to work simultaneously.The height of the cargo machine should not exceed 4 meters .The width of the machine should be 1 meter.The interior design should be fully metal based and it should not cross the budget of 1500.
+Cargo need to be transferred from one building to another building.The cargo transfer machine should be user friendly and it should be able to work simultaneously.The height of the cargo machine should not exceed 1 meters .The width of the machine should be 1 meter.The interior design should be fully metal based and it should not cross the budget of 1500.
 
 
 
@@ -24,7 +24,7 @@ Cargo need to be transferred from one building to another building.The cargo tra
 |3|what is the budget of the total work?|1500/-|constraints|
 |4|what should be the cost of the machine?|2000/-|constraints|
 |5|How many compartments are there in the Building|10|
-|6|what should be the weight of the machine?| should not exceed 5 kg|constraints|
+|6|what should be the weight of the machine?| should not exceed 2kg|constraints|
 |7|what should be the length of the machine?|within 1 meters|constraints|
 |8|what other functions you expect to be included?|It should carry more cargo in less duration |functions|
 |9|what must be the basic function of the machine?|carrying the cargo up and down|functions|
@@ -37,7 +37,7 @@ Cargo need to be transferred from one building to another building.The cargo tra
 
 |Sl.no|Observation and from literary survey|Requirements|
 |--|--|--|
-|1|Based on the weight of cargo |should not exceed 5kg|
+|1|Based on the weight of cargo |should not exceed 2kg|
 |2|based on the cost of the machine|The price should not cross 2000|
 |3|Based on the performance|It should work fast and should be safe|
 
@@ -72,12 +72,12 @@ Pair-wise comparison chart
 
 
 # Problem definition version 1.2
-|"design a cargo machine which should be effective and safe the cost of the machine should be 2000 and the weight of the machine should not exceed 5 kg the length of the cargo machine should be within 1 meters"
+|"design a cargo machine which should be effective and safe the cost of the machine should be 2000 and the weight of the machine should not exceed 2 kg the length of the cargo machine should be within 1 meters"
 |--|
 
 
 # Problem definition version 1.3
-|"Design a cargo machine which should be effective and safe it should be used by he workers the cost of machine should be 2000 the  weight should be 5 kg length should be 1 meters it should carry more cargo in less duration and it should be user friendly"|
+|"Design a cargo machine which should be effective and safe it should be used by he workers the cost of machine should be 2000 the  weight should be 2kg length should be 1 meters it should carry more cargo in less duration and it should be user friendly"|
 |--|
 
 
