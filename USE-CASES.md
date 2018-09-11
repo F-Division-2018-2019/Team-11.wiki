@@ -23,5 +23,7 @@
 |Display the screen | |Light|By voice|sensor|
 |Select the input|Touch screen|key pad|voice|
 |Alert notification|sound|LED light|screen|
+|Off the machine|key pad|touchscreen|voice| |
+|Transfer of cargo|Plane crank slide|Telescope belt|Gravity rolles|Constant speed mechanism|
 
 
