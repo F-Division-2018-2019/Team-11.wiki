@@ -26,9 +26,9 @@
 |Off the machine|key pad|touchscreen|voice| |
 |Transfer of cargo|Plane crank slide|Telescope belt|Gravity rolles|Constant speed mechanism|
 
-## Black Box
-|Black box|
-|-----|
+
+
+
                  
 
 
