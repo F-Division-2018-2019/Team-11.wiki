@@ -19,12 +19,12 @@
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|
-|On the Machine|By electricity|solar|Battery|Generator|
+||By electricity|solar|Battery|Generator|
 |Display the screen | |Light|By voice|sensor|
 |Select the input|Touch screen|key pad|voice|
 |Alert notification|sound|LED light|screen|
-|Off the machine|key pad|touchscreen|voice| |
-|Transfer of cargo|Plane crank slide|Telescope belt|Gravity rolles|Constant speed mechanism|
+||key pad|touchscreen|voice| |
+|Transfer of cargo|Plane crank slide|Conveyor belt|Gravity rolles|Constant speed mechanism|
 
 
 
