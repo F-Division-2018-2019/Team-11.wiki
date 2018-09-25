@@ -19,11 +19,11 @@
 
 |Functions|Mean 1|Mean 2|Mean 3|Mean 4|
 |--|--|--|--|--|
-||By electricity|solar|Battery|Generator|
-|Display the screen | |Light|By voice|sensor|
+|Energy supply|By electricity|solar|Battery|Generator|
+|Display |By screen |Light|By voice|sensor|
 |Select the input|Touch screen|key pad|voice|
 |Alert notification|sound|LED light|screen|
-||key pad|touchscreen|voice| |
+|Control|key pad|touchscreen|voice| |
 |Transfer of cargo|Plane crank slide|Conveyor belt|Gravity roller|Constant speed mechanism|
 
 
