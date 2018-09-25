@@ -24,7 +24,7 @@
 |Select the input|Touch screen|key pad|voice|
 |Alert notification|sound|LED light|screen|
 ||key pad|touchscreen|voice| |
-|Transfer of cargo|Plane crank slide|Conveyor belt|Gravity rolles|Constant speed mechanism|
+|Transfer of cargo|Plane crank slide|Conveyor belt|Gravity roller|Constant speed mechanism|
 
 
 
