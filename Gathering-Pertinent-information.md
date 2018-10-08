@@ -19,7 +19,7 @@ In economics, cargo or freight are goods or produce being conveyed – generally
 ### Road
 
   It covers every corner of the country which the railway transport even could not cover. Road transport provides the basic infrastructural facilities to both the agricultural and industrial sector of the country.!    
-![](https://3.imimg.com/data3/CY/WS/MY-4044508/road-transport-service-500x500.jpg)                     
+                  
                                                                                                                          
                                                                                                                          
                                                                                                                          
@@ -29,14 +29,14 @@ In economics, cargo or freight are goods or produce being conveyed – generally
 ### Air
 Air transport is the fastest mode of transport which has reduced distances and converted the world into one unit. But it is also the costliest mode of transport beyond the reach of many people. 
 
-![](https://www.joc.com/sites/default/files/resize/field_feature_image/_assets_img_home_Peak_Air_OPs_LR-700x509.jpg)
+
 
 
 # Cargo shifting machine
 
 
 
-## Related images
+## Existing solutions
 This model consist of dc motor,battery,switches,cardboard and conveyor belt.This is used to carry cargo from one building to another building.
 
 
@@ -50,6 +50,32 @@ This model consist of dc motor,battery,switches,cardboard and conveyor belt.This
 
 
 ![](https://www.bing.com/th?id=OIP.5rgs-POZSXVqJOvNcH64QAHaHa&w=225&h=216&c=7&o=5&dpr=1.5&pid=1.7)
+
+
+## Cargo belt loader                                                                                                         
+  Belt loaders are vehicles with conveyor belts for unloading and loading of baggage and cargo onto aircraft and we can use it to shift cargo from one multibuilding to another building. A belt loader is positioned at the door sill of an aircraft hold (baggage compartment) during operation. Belt loaders are used for narrowbody aircraft, and the bulk hold of wide body aircraft.
+
+
+
+
+
+
+
+
+
+
+
+
+
+![](https://www.jbtc.com/-/media/images/aerotech/products-services/ground-support-equipment/towable-pedistrian-drive.ashx?h=421&w=767&la=en&hash=221F7D08EDB610C3936605DAAB8D0F078C3DB6FE)
+
+
+##  Aerial ropeway system
+
+
+![](https://wiki.opensourceecology.org/images/thumb/7/71/Aerial_ropeway_Claughton_Brickworks.jpg/400px-Aerial_ropeway_Claughton_Brickworks.jpg)                                                                              
+                                                                                                                      Aerial ropeway transit (ART), a type of aerial transportation mode in which we can transport  cargo .
+
 
 
 
