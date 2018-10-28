@@ -11,9 +11,9 @@
 ## Weightage
 |objectives|weightage|
 |------|------|
-|cost|6|
+|cost|8|
 |saftey|9|
-|user friendly|8|
+|user friendly|6|
 |capability|7|
 
 
