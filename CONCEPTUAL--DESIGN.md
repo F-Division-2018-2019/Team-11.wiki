@@ -1,4 +1,25 @@
-## Vertical lift conveyor
+# Objectives
+1)cost
+
+2)saftey
+
+3)user friendly
+
+4)capability
+
+
+## Weightage
+|objectives|weightage|
+|------|------|
+|cost|6|
+|saftey|9|
+|user friendly|8|
+|capability|7|
+
+
+
+
+ ## Vertical lift conveyor
 
 
 
