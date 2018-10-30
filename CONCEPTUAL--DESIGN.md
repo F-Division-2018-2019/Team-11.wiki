@@ -40,6 +40,9 @@
 |Saftey|Datum|+|++|+|
 |User friendly|Datum|-|-|-|
 |Capability|Datum|+|+|+|
+|+ve|0|32|24|24|
+|-ve|0|6|22|6|
+|Total|0|26|2|18|
 
 
 
