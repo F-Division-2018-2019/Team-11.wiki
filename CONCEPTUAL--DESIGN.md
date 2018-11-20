@@ -17,7 +17,7 @@
 |capability|7|
 
 
-# Design Idea 2
+# Design Idea 1
 
 
 
