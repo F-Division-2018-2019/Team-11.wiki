@@ -29,6 +29,16 @@
 
 
 
+#Design Idea 2
+
+##Cargo lift mechanism
+
+
+
+![](https://user-images.githubusercontent.com/42735619/49526461-dc25fe00-f8d5-11e8-952c-1347a2f773ed.jpg)
+
+
+
 
 
 
