@@ -29,6 +29,7 @@
 
 # Power Supply And conveyor Unit
 |Unit|Interaction|Bluetooth Module Unit|Power Supply And Conveyor Unit|
+|--|--|--|--|
 |Cargo Movement Unit|Material|Yes|Yes|
 |Cargo Movement Unit|Data|Yes|No|
 |Cargo Movement Unit|Energy|No|Yes|
