@@ -12,3 +12,6 @@
 
 
 ![](https://user-images.githubusercontent.com/42735619/49531034-6e7ecf80-f8df-11e8-9369-f55121938c65.png)
+
+
+#Electronic Circuit Diagram:
