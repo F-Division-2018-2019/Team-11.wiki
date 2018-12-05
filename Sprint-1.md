@@ -17,5 +17,15 @@
 
 
 
+
 #Elecronic Circuit Diagram:
 ![](https://user-images.githubusercontent.com/42735619/49508316-67889a80-f8a8-11e8-849a-a9c2e0814612.png)
+
+
+# 3D Model Of Conveyor:
+
+
+
+![](https://user-images.githubusercontent.com/42735619/49531827-1a74ea80-f8e1-11e8-8b5e-36ac82491110.png)
+
+
