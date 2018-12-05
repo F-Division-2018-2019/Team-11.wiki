@@ -93,7 +93,15 @@
 ## Design 2
 |Objective|Score Given|Justification|
 |--|--|--|
-|Cost|
+|Cost|++|The Cost Is Less Than The Design 1|
+|safety|+|Here The Cargo Is Safely Transported To Its Destination|
+|User Friendly|-|It Is Not Much User Friendly As Compared To Design 1|
+|Capability|+|It Is More Capable Than The Design 1|
+
+
+## Design 3
+|--|--|--|
+|Cost|--|
 
 
 
