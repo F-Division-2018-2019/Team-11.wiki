@@ -25,6 +25,16 @@
 |Bluetooth Module Unit|Energy|No|Yes|
 
 * Bluetooth Module Is Used To Control The DC Motor
+* It Is Also Used To Control The Sensors Such As IR And Ultrasonic Sensor
+
+# Power Supply And conveyor Unit
+|Unit|Interaction|Bluetooth Module Unit|Power Supply And Conveyor Unit|
+|Cargo Movement Unit|Material|Yes|Yes|
+|Cargo Movement Unit|Data|Yes|No|
+|Cargo Movement Unit|Energy|No|Yes|
+
+* Energy Must Be Given To Lifter To Lift The Cargo
+* Energy Must Be Given To Bluetooth Module To Control DC Motor
 
  
  
