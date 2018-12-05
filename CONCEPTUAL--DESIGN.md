@@ -66,7 +66,7 @@
 |Objectives|Design 1|Design 2|Design 3|Design 4|
 |---|---|----|----|----|
 |Cost|Datum|++|--|+|
-|Saftey|Datum|+|++|+|
+|Safety|Datum|+|++|+|
 |User friendly|Datum|-|-|-|
 |Capability|Datum|+|+|+|
 |+ve|0|32|24|24|
@@ -77,6 +77,24 @@
 
 # The Best Concept Selected Is:
 *  Design Idea 2.
+
+# Justification:
+
+## Design 1
+
+|Objective|Score Given|Justification|
+|--|--|--|
+|Cost|-|datum|
+|Safety|-|datum
+|User Friendly|-|datum|
+|Capability|-|datum|
+
+
+## Design 2
+|Objective|Score Given|Justification|
+|--|--|--|
+|Cost|
+
 
 
 
