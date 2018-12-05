@@ -7,7 +7,7 @@
 
 ## Interaction Between The Systems
 
-# Lifting The Cargo:
+# Cargo Movement Unit:
 |Unit|Interaction|Bluetooth Module Unit|Power Supply And Conveyor Unit|
 |--|--|--|--|
 |Cargo Movement Unit|Material|No|Yes|
