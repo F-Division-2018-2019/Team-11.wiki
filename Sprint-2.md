@@ -15,3 +15,10 @@
 
 
 #Electronic Circuit Diagram:
+
+
+
+
+
+![](https://user-images.githubusercontent.com/42735619/49531406-3f1c9280-f8e0-11e8-9b0b-da4399733dd9.png)
+
