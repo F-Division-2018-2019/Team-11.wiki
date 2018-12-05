@@ -29,6 +29,17 @@
 
 
 
+#Design Idea 2
+
+
+##Cargo Lift Mechanism
+
+
+![](https://user-images.githubusercontent.com/42735619/49526687-5e162700-f8d6-11e8-92cc-9c79cb5e16ae.jpg)
+
+
+
+
 #Design Idea 3
 
 ##Rope Robot
