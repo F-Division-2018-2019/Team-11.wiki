@@ -35,7 +35,7 @@
 ##Cargo Lift Mechanism
 
 
-![](https://user-images.githubusercontent.com/42735619/49526687-5e162700-f8d6-11e8-92cc-9c79cb5e16ae.jpg)
+![](https://user-images.githubusercontent.com/42735619/49526845-b0574800-f8d6-11e8-8f00-10ff4f6cc16a.jpg)
 
 
 
