@@ -100,8 +100,23 @@
 
 
 ## Design 3
+|Objective|Score Given|Justification|
 |--|--|--|
-|Cost|--|
+|Cost|--|It Is Not Within The Limit Given By The Client|
+|Safety|-|The Cargo May Fall Through The Arm Of The Rope Bot|
+|User Friendly|-|It Is Risky As Compared To The Design 1|
+|Capability|+|It Is More Capable As It Holds Huge Amount Of Cargo|
+
+
+## Design  4
+|Objective|Score Given|Justification|
+|--|--|--|
+|Cost|+|It Just Transfers The Cargo Down And Up Not On The Other Side|
+|Safety|+|The Cargo May Not Fall Because It Just Lifts The Cargo Up And Down|
+|User Friendly|-|It Is Not User Friendly Because People Have To Place The Cargo Within The Rope|
+|Capability|+|It Is Capable Than Design 1 Because The Rope Will Be More Tight And It Doesn't Break Easily  |
+
+
 
 
 
