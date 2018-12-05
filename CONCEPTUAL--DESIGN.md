@@ -29,10 +29,10 @@
 
 
 
-#Design Idea 2
+# Design Idea 2
 
 
-##Cargo Lift Mechanism
+## Cargo Lift Mechanism
 
 
 ![](https://user-images.githubusercontent.com/42735619/49526845-b0574800-f8d6-11e8-8f00-10ff4f6cc16a.jpg)
@@ -40,9 +40,9 @@
 
 
 
-#Design Idea 3
+# Design Idea 3
 
-##Rope Robot
+## Rope Robot
 
 
 
