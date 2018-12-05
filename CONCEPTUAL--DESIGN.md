@@ -75,7 +75,8 @@
 
 
 
-# The Best Concept Selected Is:Design Idea 2.
+# The Best Concept Selected Is:
+*  Design Idea 2.
 
 
 
