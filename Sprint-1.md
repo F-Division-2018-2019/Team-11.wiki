@@ -8,3 +8,5 @@
 |5|Thredding Rod|6mm|2|Rotation|
 |6|Washers|6mm|2|To Distribute The Pressure|  
 
+
+# Flow Chart:
