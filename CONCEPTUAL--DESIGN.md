@@ -49,6 +49,13 @@
 ![](https://user-images.githubusercontent.com/42735619/49526461-dc25fe00-f8d5-11e8-952c-1347a2f773ed.jpg)
 
 
+# Design Idea 4
+
+## Vertical Rope Robot
+
+
+![](https://user-images.githubusercontent.com/42735619/49527007-01ffd280-f8d7-11e8-9dab-695cb93bf0a9.jpg)
+
 
 
 
