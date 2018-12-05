@@ -54,7 +54,8 @@
 ## Vertical Rope Robot
 
 
-![](https://user-images.githubusercontent.com/42735619/49527007-01ffd280-f8d7-11e8-9dab-695cb93bf0a9.jpg)
+![](https://user-images.githubusercontent.com/42735619/49527179-56a34d80-f8d7-11e8-84c9-2f7cad8d1f52.jpg)
+
 
 
 
